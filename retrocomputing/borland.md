@@ -3,3 +3,13 @@
 ## Pascal
 
  * [They don’t make ’em like that any more: Borland Turbo Pascal 7](https://kevinboone.me/tpwin.html)
+ * [My own Delphi story - celebrating 25 years](https://damieng.com/blog/2020/02/14/delphi-birthday-my-story/)
+ * Graphics Vision
+     * [MKM Software](https://www.math.ucdavis.edu/~mkoeppe/mkm/mkmeng.html)
+ * Object Windows Library (OWL)
+     * [Tutorial: OWL Chess in Pascal on Windows 3.1 (History)](https://www.youtube.com/watch?v=UxbSHExyeYY) 
+
+## C++
+
+ * [Borland C++ v2.0 for OS/2](http://www.os2ezine.com/v1n11/bcc.htm)
+ * [Dr.Bob's C++Builder Gate: Borland C++Builder 3 is Here!](http://drbob42.com/cbuilder/bcb3.htm)
