@@ -35,6 +35,17 @@
 
  * [Iconography of the X Window System: The Boot Stipple](https://matttproud.com/blog/posts/x-window-system-boot-stipple.html)
 
+### Programming
+
+#### Libraries
+
+ * [python-xlib](https://github.com/python-xlib/python-xlib) ([documentation](https://python-xlib.github.io), [examples](https://github.com/python-xlib/python-xlib/tree/master/examples))
+
+#### Reference documentation
+
+ * [The Xlib Manual](https://tronche.com/gui/x/xlib/)
+ * [Technical X Window System and Motif WWW Sites](https://web.archive.org/web/20201228053920/https://www.rahul.net/kenton/xsites.html)
+
 ### Extensions
 
 #### DBE
