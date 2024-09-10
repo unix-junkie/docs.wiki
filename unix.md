@@ -18,12 +18,43 @@
      * [themes.effx.us/packages/e16](https://themes.effx.us/packages/e16/)
      * [ps.ucw.cz/e16/e16-themes-gallery](https://ps.ucw.cz/e16/e16-themes-gallery/)
 
+#### Other
+
+ * xwinman.org [mirror](https://xteddy.org/xwinman/)
+
+### Utilities
+
+ * [XMem](https://xteddy.org/xmem.html)
+
+### Fonts
+
+ * [X Fonts Display Poorly? Not Anymore](https://linuxgazette.net/issue96/adam.html)
+ * [How Fonts Interact with the X Server and X Clients](https://linuxgazette.net/128/adam.html)
+
+### X Server
+
+ * [Iconography of the X Window System: The Boot Stipple](https://matttproud.com/blog/posts/x-window-system-boot-stipple.html)
+
 ### Extensions
 
 #### DBE
 
  * [Creating a double buffered X window with the DBE X extension](http://wili.cc/blog/xdbe.html)
  * [Playing with X11 Double Buffering Extension](https://youtube.com/watch?v=osnd75j7Wco)
+
+## Terminal emulators
+
+ * [ANSI Terminal security in 2023 and finding 10 CVEs](https://dgl.cx/2023/09/ansi-terminal-security)
+ * [State of the Terminal](https://gpanders.com/blog/state-of-the-terminal/)
+
+## Command-line utilities and terminal applications
+
+ * [Creating a productive terminal environment](https://spinscale.de/posts/2019-05-28-creating-a-productive-terminal-environment.html)
+ * [Unix System Monitoring and Diagnostic CLI Tools](https://docs.sweeting.me/s/system-monitoring-tools)
+
+## Dynamic libraries
+
+ * [Using `LD_PRELOAD` mixed 64bit/32bit environment in Linux](https://stackoverflow.com/questions/36849507)
 
 ## History
 
