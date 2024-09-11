@@ -57,7 +57,8 @@
 ## Terminal emulators
 
  * [ANSI Terminal security in 2023 and finding 10 CVEs](https://dgl.cx/2023/09/ansi-terminal-security)
- * [State of the Terminal](https://gpanders.com/blog/state-of-the-terminal/)
+ * [State of the Terminal](https://gpanders.com/blog/state-of-the-terminal/), also [video\
+   ![](https://img.youtube.com/vi/N7QX9XlLljM/0.jpg)](https://www.youtube.com/watch?v=N7QX9XlLljM)
 
 ## Command-line utilities and terminal applications
 
