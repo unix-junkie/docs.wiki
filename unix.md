@@ -50,7 +50,7 @@
 
 #### DBE
 
- * [Creating a double buffered X window with the DBE X extension](http://wili.cc/blog/xdbe.html)
+ * [Creating a double buffered X window with the DBE X extension](https://web.archive.org/web/20240421121914/http://wili.cc/blog/xdbe.html)
  * [Playing with X11 Double Buffering Extension\
    ![](https://img.youtube.com/vi/osnd75j7Wco/0.jpg)](https://youtube.com/watch?v=osnd75j7Wco)
 
