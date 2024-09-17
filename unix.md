@@ -65,6 +65,8 @@
  * [Creating a productive terminal environment](https://spinscale.de/posts/2019-05-28-creating-a-productive-terminal-environment.html)
  * [Unix System Monitoring and Diagnostic CLI Tools](https://docs.sweeting.me/s/system-monitoring-tools)
 
+## [Administration](unix/administration.md)
+
 ## Dynamic libraries
 
  * [Using `LD_PRELOAD` mixed 64bit/32bit environment in Linux](https://stackoverflow.com/questions/36849507)
