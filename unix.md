@@ -67,10 +67,6 @@
 
 ## [Administration](unix/administration.md)
 
-## Dynamic libraries
-
- * [Using `LD_PRELOAD` mixed 64bit/32bit environment in Linux](https://stackoverflow.com/questions/36849507)
-
 ## History
 
  * [The Rise and Fall of Silicon Graphics](https://www.abortretry.fail/p/the-rise-and-fall-of-silicon-graphics)
