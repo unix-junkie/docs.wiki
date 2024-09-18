@@ -13,3 +13,4 @@
 
  * [Borland C++ v2.0 for OS/2](http://www.os2ezine.com/v1n11/bcc.htm)
  * [Dr.Bob's C++Builder Gate: Borland C++Builder 3 is Here!](http://drbob42.com/cbuilder/bcb3.htm)
+ * [The IDEs we had 30 years ago... and we lost](https://blogsystem5.substack.com/p/the-ides-we-had-30-years-ago-and)
