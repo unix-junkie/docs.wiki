@@ -7,4 +7,4 @@
 * [Windows](retrocomputing/windows.md)
 * [Borland](retrocomputing/borland.md)
 
-## [Programing](programming.md)
+## [Programming](programming.md)
