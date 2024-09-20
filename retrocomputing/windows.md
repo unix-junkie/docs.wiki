@@ -54,3 +54,13 @@ _wxPython_ provides binary builds that target Python 2.5:
      * [Windows XP web activation is finally dead...](https://www.reddit.com/r/windowsxp/comments/wwjy5j/windows_xp_web_activation_is_finally_dead/) (also [here](https://old.reddit.com/r/windowsxp/comments/wwjy5j/windows_xp_web_activation_is_finally_dead/))
  * Windows 10
      * [Keyhole](https://massgrave.dev/blog/keyhole)
+
+## Update
+
+ * [Windows 2000 updates](https://i430vx.net/files/Win2k/Get%20working%20winupdate/)
+ * [Legacy Update](https://legacyupdate.net) (Windows 2000 onwards)\
+   [![Get Windows Update Working on Old Windows Versions! - Legacy Update Demo](https://img.youtube.com/vi/5faA4ph4Fo8/0.jpg)](https://www.youtube.com/watch?v=5faA4ph4Fo8)
+ * [Update Windows 2000, XP and Vista the Easy Way: Using a WSUS Server\
+   ![Update Windows 2000, XP and Vista the Easy Way: Using a WSUS Server!](https://img.youtube.com/vi/vdIVMwV9MCk/0.jpg)](https://www.youtube.com/watch?v=vdIVMwV9MCk)
+ * [Windows Update Restored](https://windowsupdaterestored.com)\
+   [![Getting Windows Update To Work on Windows 9x!](https://img.youtube.com/vi/xbeqLmSVqvs/0.jpg)](https://www.youtube.com/watch?v=xbeqLmSVqvs)
