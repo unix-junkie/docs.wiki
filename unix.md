@@ -2,7 +2,7 @@
 
 ## X11
 
-### Window Managers
+### Window managers
 
 #### Mwm
 
@@ -31,7 +31,11 @@
  * [X Fonts Display Poorly? Not Anymore](https://linuxgazette.net/issue96/adam.html)
  * [How Fonts Interact with the X Server and X Clients](https://linuxgazette.net/128/adam.html)
 
-### X Server
+### X resources
+
+ * [What goes into an X resource and its name](https://utcc.utoronto.ca/~cks/space/blog/unix/XResourcesNaming)
+
+### X server
 
  * [Iconography of the X Window System: The Boot Stipple](https://matttproud.com/blog/posts/x-window-system-boot-stipple.html)
 
