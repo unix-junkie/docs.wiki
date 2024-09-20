@@ -13,6 +13,14 @@
 
 ## 9.x
 
+### Drivers
+
+#### Video
+
+ * [Universal VBE Video Display Driver (for Windows 9x Architecture)](https://bearwindows.zcm.com.au/vbe9x.htm)
+ * [SW and HW accelerated GPU driver for Windows 9x Virtual Machines](https://github.com/JHRobotics/softgpu)
+ * [1366x768 on Win98 VM in VirtualBox](https://www.reddit.com/r/windows98/comments/hjufiu/1366x768_on_win98_vm_in_virtualbox/)
+
 ### Software
 
 #### Python
