@@ -68,7 +68,7 @@
 
  * [Creating a productive terminal environment](https://spinscale.de/posts/2019-05-28-creating-a-productive-terminal-environment.html)
  * [Unix System Monitoring and Diagnostic CLI Tools](https://docs.sweeting.me/s/system-monitoring-tools)
- * [Awesome Command Line Apps - Use your terminal shell to do awesome things](https://git.herrbischoff.com/awesome-command-line-apps/about/)
+ * [Awesome Command Line Apps - Use your terminal shell to do awesome things](https://git.herrbischoff.com/awesome-command-line-apps/about/) ([local copy](unix/awesome-command-line-apps.md))
 
 ## [Administration](unix/administration.md)
 
