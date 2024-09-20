@@ -1,5 +1,7 @@
 # Windows
 
+[Parent Directory](../README.md)
+
 ## 3.x
 
 ### Software
@@ -8,6 +10,38 @@
  * Win32s
      * [Win32s](https://winworldpc.com/product/win32s/)
      * [The Win32s compatibility list](http://stephan.win31.de/w32slist.htm)
+
+## 9.x
+
+### Software
+
+#### Python
+
+The last version to officially support Windows 9x is [2.5.4](https://www.python.org/downloads/release/python-254/).
+Versions 2.5.5 and 2.5.6, released in 2010 and 2011, contain additional security
+fixes, but no binary builds were produced.
+
+_wxPython_ provides binary builds that target Python 2.5:
+
+ * [2.8.11.0](https://sourceforge.net/projects/wxpython/files/wxPython/2.8.11.0/) (separate Unicode and ANSI builds)
+     * The Win32 version of wxPython is distributed as a set of standard
+       self-installing executables. This allows you the convenience of using the
+       Start Menu and Add/Remove Programs just like any other Windows software.\
+       \
+       There are two versions of wxPython for each of the supported Python
+       versions on Win32. They are nearly identical, except one of them has been
+       compiled with support for the Unicode version of the platform APIs.
+       Unless you've been told differently, you probably want to get the Unicode
+       build of wxPython. Although they are not natively Unicode like NT-based
+       systems, the Unicode build of wxPython will also mostly work on Windows
+       98/Me systems using a Microsoft hack called
+       [MSLU](https://en.wikipedia.org/wiki/Microsoft_Layer_for_Unicode) (or
+       `unicows.dll`) that translates unicode API calls to ansi API calls.
+       However the coverage of the API is not complete so there are some
+       difficult bugs lurking in there, so the best thing to do is to upgrade
+       your machines if possible, otherwise Windows 98/Me users may want to try
+       the ANSI build instead.
+ * [2.9.1.1](https://sourceforge.net/projects/wxpython/files/wxPython/2.9.1.1/)
 
 ## Activation
 
