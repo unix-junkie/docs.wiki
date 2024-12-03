@@ -10,19 +10,58 @@
  * Win32s
      * [Win32s](https://winworldpc.com/product/win32s/)
      * [The Win32s compatibility list](http://stephan.win31.de/w32slist.htm)
+ * [Port of putty 0.76 to Windows 3.1+Win32s](https://github.com/Toyoyo/putty-win32s)
 
 ## 9.x
 
+### Installation
+
+#### Partition alignment
+
+##### General notes on disk partitioning
+
+ * [What does FAT reserve clusters for?](https://superuser.com/questions/1329103)
+ * [Western Digital Green drive from 512 byte sectors (jumpered) to 4k byte sectors (removal of jumper)](https://superuser.com/questions/291978)
+ * [6. Disk geometry, partitions and `overlap'](https://aeb.win.tue.nl/linux/Large-Disk-6.html)
+
+##### SSD disks
+
+ * [Why should I align SSD with offset of 128 sector when sectors per track is 63?](https://superuser.com/questions/659231)
+ * [Planning to install SSD in my Windows 98 machine. Help, advice, suggestions, etc.?](https://www.vogons.org/viewtopic.php?f=46&t=72792)
+ * [Pre-aligning a partition for use on an SSD](https://wp.xin.at/archives/1449)
+
+#### General notes
+
+ * [Установка Windows 98 на современный ПК](https://web.archive.org/web/20240308050509/https://habr.com/ru/articles/520448/)
+ * [Автоматизация установки Windows 98](https://sergeytroshin.ru/articles/windows-98-unattended/)
+
 ### Drivers
+
+#### CPU
+
+ * [Patch for Windows 9x to fix CPU issues](https://github.com/JHRobotics/patcher9x)
 
 #### Video
 
  * [Windows 9x Video Minidriver HD+](https://www.os2museum.com/wp/windows-9x-video-minidriver-hd/) ([binary](https://www.os2museum.com/files/boxv9x.img), [source](https://www.os2museum.com/hg/boxv9x/))
  * [Universal VBE Video Display Driver (for Windows 9x Architecture)](https://bearwindows.zcm.com.au/vbe9x.htm)
+ * [Virtual Display driver for Windows 95/98/Me](https://github.com/JHRobotics/vmdisp9x)
  * [SW and HW accelerated GPU driver for Windows 9x Virtual Machines](https://github.com/JHRobotics/softgpu)
  * [1366x768 on Win98 VM in VirtualBox](https://www.reddit.com/r/windows98/comments/hjufiu/1366x768_on_win98_vm_in_virtualbox/)
 
+#### Yamaha YMF 7x4
+
+ * [Yamaha YMF7x4 Guide](https://www.vogons.org/viewtopic.php?t=48133)
+ * [Sensaura on Yamaha YMF 7x4 cards](https://www.vogons.org/viewtopic.php?f=62&t=73837)
+ * [No sound using Yamaha YMF744/754 VXD drivers under Windows 98SE](https://www.vogons.org/viewtopic.php?t=77771)
+ * [Problems with a YMF754 inside a Toshiba Tecra 8200](https://www.vogons.org/viewtopic.php?t=74748)
+
 ### Software
+
+#### Microsoft Layer for Unicode
+
+ * [Microsoft Layer for Unicode](https://en.wikipedia.org/wiki/Microsoft_Layer_for_Unicode)
+ * [Why/how MSLU came to be, and more](https://web.archive.org/web/20110522102601/http://blogs.msdn.com/b/michkap/archive/2005/02/12/371650.aspx)
 
 #### Python
 
@@ -51,6 +90,10 @@ _wxPython_ provides binary builds that target Python 2.5:
        your machines if possible, otherwise Windows 98/Me users may want to try
        the ANSI build instead.
  * [2.9.1.1](https://sourceforge.net/projects/wxpython/files/wxPython/2.9.1.1/)
+
+### Other
+
+ * [Reproducing the printer hack of Windows 95](https://dpolakovic.space/blogs/windows-95-printer-hack)
 
 ## Activation
 
