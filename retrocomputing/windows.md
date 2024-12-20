@@ -4,6 +4,10 @@
 
 ## 3.x
 
+### Installation
+
+ * [Install & Configure MS-DOS 6.22 & Windows 3.1 using Oracle VirtualBox](https://socket3.wordpress.com/2016/08/25/install-configure-ms-dos-6-22-and-windows-3-1-using-oracle-virtualbox/)
+
 ### Software
 
  * [Windows 3.1x Software](http://gaby.de/win3x/esoft.htm)
@@ -11,6 +15,12 @@
      * [Win32s](https://winworldpc.com/product/win32s/)
      * [The Win32s compatibility list](http://stephan.win31.de/w32slist.htm)
  * [Port of putty 0.76 to Windows 3.1+Win32s](https://github.com/Toyoyo/putty-win32s)
+ * [Windows Resource Kit for Windows 3.1](https://socket3.wordpress.com/2016/10/08/ebay-purchase-2-windows-resource-kit-for-windows-3-1/)
+ * [Microsoft Configuration Specialist 2.1](https://socket3.wordpress.com/2017/09/12/microsoft-configuration-specialist-2-1/)
+
+### Other
+
+ * [Inside Windows 3](https://www.xtof.info/inside-windows3.html)
 
 ## 9.x
 
@@ -32,6 +42,8 @@
 
 #### General notes
 
+ * [Install & Configure Windows 98 Using Oracle VirtualBox](https://socket3.wordpress.com/2018/10/28/install-configure-windows-98-using-oracle-virtualbox/)
+ * [Install & Configure Windows 95 Using Oracle VirtualBox](https://socket3.wordpress.com/2016/09/06/install-configure-windows-95-using-oracle-virtualbox/)
  * [Установка Windows 98 на современный ПК](https://web.archive.org/web/20240308050509/https://habr.com/ru/articles/520448/)
  * [Автоматизация установки Windows 98](https://sergeytroshin.ru/articles/windows-98-unattended/)
 
@@ -57,6 +69,11 @@
  * [Problems with a YMF754 inside a Toshiba Tecra 8200](https://www.vogons.org/viewtopic.php?t=74748)
 
 ### Software
+
+#### PowerToys
+
+ * [Using Windows 95 PowerToys](https://socket3.wordpress.com/2016/10/22/using-windows-95-powertoys/)
+ * [Using Windows 95 Kernel PowerToys](https://socket3.wordpress.com/2016/10/24/using-windows-95-kernel-powertoys/)
 
 #### Microsoft Layer for Unicode
 
@@ -94,6 +111,7 @@ _wxPython_ provides binary builds that target Python 2.5:
 ### Other
 
  * [Reproducing the printer hack of Windows 95](https://dpolakovic.space/blogs/windows-95-printer-hack)
+ * [Designing Windows 95’s User Interface](https://socket3.wordpress.com/2018/02/03/designing-windows-95s-user-interface/)
 
 ## Activation
 
