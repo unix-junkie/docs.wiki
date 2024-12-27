@@ -7,6 +7,7 @@
 ### Installation
 
  * [Install & Configure MS-DOS 6.22 & Windows 3.1 using Oracle VirtualBox](https://socket3.wordpress.com/2016/08/25/install-configure-ms-dos-6-22-and-windows-3-1-using-oracle-virtualbox/)
+ * [Running Windows 3.1 Enhanced mode on FreeDOS](https://danielectra.github.io/blog/windows-31-on-freedos)
 
 ### Software
 
