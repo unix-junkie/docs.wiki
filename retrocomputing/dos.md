@@ -112,7 +112,7 @@ dd if=/dev/zero of=path/to/hda.img bs=512 count=4192965
 #### Mounting a hard drive image in Linux
 
 The image file may be later mounted as a loop device (assuming codepage 866 is
-compiled into the kernel, `modprobe nls_cp437`):
+compiled into the kernel, `modprobe nls_cp866`):
 
 ```bash
 sudo mount -t vfat -o loop,offset=32256,codepage=866,iocharset=utf8,fmask=133,uid=$(id -u),gid=$(id -g) path/to/hda.img mountpoint/
