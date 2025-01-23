@@ -118,6 +118,18 @@ compiled into the kernel, `modprobe nls_cp866`):
 sudo mount -t vfat -o loop,offset=32256,codepage=866,iocharset=utf8,fmask=133,uid=$(id -u),gid=$(id -g) path/to/hda.img mountpoint/
 ```
 
+#### Video drivers
+
+By default, DOSBox emulates _S3 Trio64V+_ video card.
+Drivers for Windows 3.x are available.
+
+The driver package from _S3_ replaces some of the bitmap fonts (`*.fon`) files
+shipped with a localized (e.g.: Russian) version of Windows 3.x.
+This messes up Cyrillic fonts.
+
+Be sure to back up your `*.fon` files immediately after Windows installation,
+and restore the fonts once you've installed _S3_ video drivers.
+
 ### Configuration files
 
 Initially, a reasonable `config.sys` might look like this:
