@@ -9,6 +9,33 @@
  * [Install & Configure MS-DOS 6.22 & Windows 3.1 using Oracle VirtualBox](https://socket3.wordpress.com/2016/08/25/install-configure-ms-dos-6-22-and-windows-3-1-using-oracle-virtualbox/)
  * [Running Windows 3.1 Enhanced mode on FreeDOS](https://danielectra.github.io/blog/windows-31-on-freedos)
 
+### Drivers
+
+#### Video
+
+ * There's an official SVGA driver released by Microsoft. It's already included
+   with Windows 3.11 and WFW 3.11. The driver supports resolutions up to **1024x768x256**.
+   There's a patch by [_Japheth_](https://www.japheth.de) which allows the driver
+   to support VESA modes.\
+   Links:
+   * [Generic SVGA Driver (Windows 3.1)](https://winworldpc.com/product/generic-svga-driver-/generic-svga-driver-windows-31)
+   * [Windows 3.1x 256-color VESA/VBE Compatible Driver](https://bearwindows.zcm.com.au/win31x.htm#2)
+   * [SVGA - official driver - Win3x.Org](http://www.win3x.org/win3board/viewtopic.php?t=18031)
+   * [Windows 3.x Resources - Download Files](https://web.archive.org/web/20080705173905/http://oldfiles.org.uk/powerload/win3x.htm)
+   * [japheth.de/dwnload1.html](https://www.japheth.de/dwnload1.html)
+   * [VESA patch (Windows 3.1x) - Win3x.Org](http://www.win3x.org/win3board/viewtopic.php?t=5408)
+ * There's a [Modern Generic SVGA driver for Windows 3.1](https://github.com/PluMGMK/vbesvga.drv)
+ * Michal Necasek from _OS/2 Museum_ started working on a
+   [Windows 3.x display driver](https://web.archive.org/web/20250108093704/https://www.os2museum.com/wp/antique-display-driving/),
+   but [stopped his work](https://web.archive.org/web/20250104202206/https://www.os2museum.com/wp/windows-3-x-vddvga/)
+   after a short while.
+
+#### Mouse
+
+ * [VirtualBox Mouse Driver for Windows 3.x](https://git.javispedro.com/cgit/vbmouse.git/tree/)
+ * [VBADOS, a set of TSR utilities to be used inside MS-DOS virtual machines (and Windows 3.x)](https://git.javispedro.com/cgit/vbados.git/about/)
+ * [VMware mouse driver for Windows 3.1](https://github.com/NattyNarwhal/vmwmouse)
+
 ### Software
 
  * [Windows 3.1x Software](http://gaby.de/win3x/esoft.htm)
