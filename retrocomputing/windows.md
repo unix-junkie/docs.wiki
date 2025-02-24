@@ -13,22 +13,27 @@
 
 #### Video
 
- * There's an official SVGA driver released by Microsoft. It's already included
-   with Windows 3.11 and WFW 3.11. The driver supports resolutions up to **1024x768x256**.
-   There's a patch by [_Japheth_](https://www.japheth.de) which allows the driver
-   to support VESA modes.\
-   Links:
-   * [Generic SVGA Driver (Windows 3.1)](https://winworldpc.com/product/generic-svga-driver-/generic-svga-driver-windows-31)
-   * [Windows 3.1x 256-color VESA/VBE Compatible Driver](https://bearwindows.zcm.com.au/win31x.htm#2)
-   * [SVGA - official driver - Win3x.Org](http://www.win3x.org/win3board/viewtopic.php?t=18031)
-   * [Windows 3.x Resources - Download Files](https://web.archive.org/web/20080705173905/http://oldfiles.org.uk/powerload/win3x.htm)
-   * [japheth.de/dwnload1.html](https://www.japheth.de/dwnload1.html)
-   * [VESA patch (Windows 3.1x) - Win3x.Org](http://www.win3x.org/win3board/viewtopic.php?t=5408)
- * There's a [Modern Generic SVGA driver for Windows 3.1](https://github.com/PluMGMK/vbesvga.drv)
- * Michal Necasek from _OS/2 Museum_ started working on a
-   [Windows 3.x display driver](https://web.archive.org/web/20250108093704/https://www.os2museum.com/wp/antique-display-driving/),
-   but [stopped his work](https://web.archive.org/web/20250104202206/https://www.os2museum.com/wp/windows-3-x-vddvga/)
-   after a short while.
+ * VESA
+   * There's an official SVGA driver released by Microsoft. It's already included
+     with Windows 3.11 and WFW 3.11. The driver supports resolutions up to **1024x768x256**.
+     There's a patch by [_Japheth_](https://www.japheth.de) which allows the driver
+     to support VESA modes.\
+     Links:
+     * [Generic SVGA Driver (Windows 3.1)](https://winworldpc.com/product/generic-svga-driver-/generic-svga-driver-windows-31)
+     * [Windows 3.1x 256-color VESA/VBE Compatible Driver](https://bearwindows.zcm.com.au/win31x.htm#2)
+     * [SVGA - official driver - Win3x.Org](http://www.win3x.org/win3board/viewtopic.php?t=18031)
+     * [Windows 3.x Resources - Download Files](https://web.archive.org/web/20080705173905/http://oldfiles.org.uk/powerload/win3x.htm)
+     * [japheth.de/dwnload1.html](https://www.japheth.de/dwnload1.html)
+     * [VESA patch (Windows 3.1x) - Win3x.Org](http://www.win3x.org/win3board/viewtopic.php?t=5408)
+   * There's a [Modern Generic SVGA driver for Windows 3.1](https://github.com/PluMGMK/vbesvga.drv)
+   * Michal Necasek from _OS/2 Museum_ started working on a
+     [Windows 3.x display driver](https://web.archive.org/web/20250108093704/https://www.os2museum.com/wp/antique-display-driving/),
+     but [stopped his work](https://web.archive.org/web/20250104202206/https://www.os2museum.com/wp/windows-3-x-vddvga/)
+     after a short while.
+ * Matrox
+   * [Matrox Downloads](https://dosdays.co.uk/topics/Manufacturers/matrox_downloads.php)
+ * S3
+   * [S3 Downloads](https://www.dosdays.co.uk/topics/Manufacturers/s3_downloads.php) 
 
 #### Mouse
 
