@@ -4,8 +4,9 @@
 
  * [They don’t make ’em like that any more: Borland Turbo Pascal 7](https://kevinboone.me/tpwin.html)
  * [My own Delphi story - celebrating 25 years](https://damieng.com/blog/2020/02/14/delphi-birthday-my-story/)
- * Graphics Vision
-     * [MKM Software](https://www.math.ucdavis.edu/~mkoeppe/mkm/mkmeng.html)
+ * Graphic(s) Vision
+     * [MKM Software](https://www.math.ucdavis.edu/~mkoeppe/mkm/mkmeng.html) (_Graphics Vision_ by **Matthias Köppe**)
+     * [PsL Monthly Shareware CD-ROM V5, #04](http://cd.textfiles.com/psl/pslv5nv04/HTML/1PGPA.HTM) (contains _Graphic Vision_ **1.20** by **Jason Burgon**)
  * Object Windows Library (OWL)
      * [Tutorial: OWL Chess in Pascal on Windows 3.1 (History)](https://www.youtube.com/watch?v=UxbSHExyeYY) 
 
