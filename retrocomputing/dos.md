@@ -120,8 +120,9 @@ sudo mount -t vfat -o loop,offset=32256,codepage=866,iocharset=utf8,fmask=133,ui
 
 #### Video drivers
 
-By default, DOSBox emulates _S3 Trio64V+_ video card.
-Drivers for Windows 3.x are available.
+By default, DOSBox emulates _S3 Trio64_ (**86C764**) video card, but Windows 3.x
+drivers for _S3 Trio64V+_ (**86C765**) or _Trio64 V2_ (**86C775** or **86C785**)
+work just as well (you need a package containing `s3trio.drv`).
 
 The driver package from _S3_ replaces some of the bitmap fonts (`*.fon`) files
 shipped with a localized (e.g.: Russian) version of Windows 3.x.
