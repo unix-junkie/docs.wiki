@@ -156,6 +156,11 @@ devicehigh=c:\dos\ramdrive.sys 8192 512 1024 /E
 devicehigh=c:\dos\ansi.sys
 ```
 
+Note, however, that `himem.sys` alone retains the CPU in _Real Mode_,
+while `emm386.exe`, even with EMS disabled (`noems novcpi`), switches to
+_Virtual 8086 Mode_,
+which may cause compatibility issues with certain software. 
+
 `autoexec.bat`:
 
 ```bat
