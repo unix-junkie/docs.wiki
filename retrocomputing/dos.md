@@ -135,16 +135,17 @@ and restore the fonts once you've installed _S3_ video drivers.
 
 Initially, a reasonable `config.sys` might look like this:
 
-```
-device=c:\dos\himem.sys /testmem:off /verbose
+```ini
+device=c:\windows\himem.sys /testmem:off /verbose
 dos=high,umb
 device=c:\dos\emm386.exe min=0 noems novcpi verbose highscan
 
 buffers=15,0
 fcbs=4,0
-files=30
-switches=/F
+files=40
 lastdrive=Z
+stacks=9,256
+switches=/F
 
 devicehigh=c:\dos\setver.exe
 
@@ -170,7 +171,7 @@ prompt $p$g
 path c:\dos
 set TEMP=c:\tmp
 
-loadhigh c:\dos\smartdrv.exe /X
+loadhigh c:\windows\smartdrv.exe /X /V
 
 mode con codepage prepare=((866) c:\dos\ega.cpi)
 mode con codepage select=866
@@ -183,7 +184,7 @@ loadhigh c:\dos\doskey /insert
 After `memmaker` is run, it adds `/L` (and, sometimes, `/S`) arguments to
 `devicehigh`, `installhigh`, and `loadhigh` commands. `config.sys`:
 
-```
+```ini
 device=c:\dos\emm386.exe min=0 noems novcpi verbose highscan I=B000-B7FF X=C800-C9FF
 
 devicehigh /L:1,12048 =c:\dos\setver.exe
@@ -196,12 +197,62 @@ devicehigh /L:1,9072 =c:\dos\ansi.sys
 `autoexec.bat`:
 
 ```bat
-loadhigh /L:0;2,45456 /S c:\dos\smartdrv.exe /X
+loadhigh /L:0;2,45456 /S c:\windows\smartdrv.exe /X /V
 
 loadhigh /L:2,16208 keyb ru,866,c:\dos\keyboard.sys
 
 loadhigh /L:1,6384 c:\dos\doskey /insert
 ```
+
+Now, since `loadhigh` directives in `autoexec.bat` can be mirrored with
+`installhigh` in `config.sys`, it's possible to move most of the `autoexec.bat`
+content (except for built-in shell interpreter commands) to `config.sys`.
+
+If the goal is to minimize the number of drivers loaded
+(either for compatibility reasons or to conserve conventional memory), then the
+reduced version of `config.sys` might look like this:
+
+```ini
+device=c:\windows\himem.sys /testmem:off /verbose
+dos=high
+
+buffers=15,0
+fcbs=4,0
+files=40
+lastdrive=Z
+stacks=9,256
+switches=/F
+
+set prompt=$p$g
+set temp=c:\tmp
+set comspec=c:\dos\command.com
+set path=c:\dos;c:\windows
+
+shell=c:\dos\command.com /P
+country=007,866,c:\dos\country.sys
+
+devicehigh=c:\dos\display.sys CON=(EGA,866,1)
+devicehigh=c:\windows\ifshlp.sys
+
+installhigh=c:\dos\mode.com con codepage prepare=((866) c:\dos\ega.cpi)
+installhigh=c:\dos\mode.com con codepage select=866
+
+installhigh=c:\windows\smartdrv.exe /X /V
+```
+
+The above will both select the console code page and install the console font,
+so that non-ASCII characters are displayed correctly, and _Windows_ no longer
+complains about missing code page on start.
+
+Neither `nlsfunc` nor `keyb` are necessary for correct _DOS_ and _Windows_
+operation, so it's better to move them to a separate `config.sys` entry:
+
+```ini
+installhigh=c:\dos\nlsfunc.exe c:\dos\country.sys
+installhigh=c:\dos\keyb.com ru,866,c:\dos\keyboard.sys
+```
+
+A structured `config.sys` example can be found at [this link](dos/config.sys).  
 
 ## DOS memory explained
 

@@ -1,0 +1,98 @@
+;
+; config.sys
+;
+; vim:ft=dosini:
+;
+
+[common]
+buffers=15,0
+fcbs=4,0
+files=40
+lastdrive=Z
+stacks=9,256
+switches=/F
+
+set prompt=$p$g
+set temp=c:\tmp
+set comspec=c:\dos\command.com
+set path=c:\dos;c:\windows;c:\nc;c:\vim\vim73;c:\bc45\bin
+set home=c:\users\bass
+
+shell=c:\dos\command.com /P
+country=007,866,c:\dos\country.sys
+
+
+[menu]
+menuitem=noxms, Real Mode
+menuitem=xms, Real Mode, XMS
+menuitem=uma, Virtual 8086 Mode, no EMS, no VCPI
+menuitem=ems, Virtual 8086 Mode, EMS
+menudefault=xms,5
+
+
+[himem]
+device=c:\windows\himem.sys /testmem:off /verbose
+
+
+[codepage]
+devicehigh=c:\dos\display.sys CON=(EGA,866,1)
+installhigh=c:\dos\mode.com con codepage prepare=((866) c:\dos\ega.cpi)
+installhigh=c:\dos\mode.com con codepage select=866
+
+
+[mouse]
+installhigh=c:\drivers\ctmouse\ctmouse.exe
+
+
+[drivers]
+devicehigh=c:\windows\ifshlp.sys
+installhigh=c:\windows\smartdrv.exe /X /V
+
+
+[xtra]
+devicehigh=c:\dos\setver.exe
+devicehigh=c:\dos\ramdrive.sys 8192 512 1024 /E
+devicehigh=c:\dos\ansi.sys
+
+installhigh=c:\dos\nlsfunc.exe c:\dos\country.sys
+installhigh=c:\dos\keyb.com ru,866,c:\dos\keyboard.sys
+installhigh=c:\dos\doskey.com /insert
+
+
+[prompt]
+set prompt=$e[01;37;45m$p$g$e[0m
+
+
+[noxms]
+include=codepage
+include=mouse
+
+
+[xms]
+include=himem
+dos=high
+include=codepage
+include=mouse
+include=drivers
+
+
+[uma]
+include=himem
+device=c:\dos\emm386.exe min=0 noems novcpi verbose highscan I=B000-B7FF X=C800-C9FF
+dos=high,umb
+include=codepage
+include=mouse
+include=drivers
+include=xtra
+include=prompt
+
+
+[ems]
+include=himem
+device=c:\dos\emm386.exe min=0 ram verbose highscan I=B000-B7FF X=C800-C9FF
+dos=high,umb
+include=codepage
+include=mouse
+include=drivers
+include=xtra
+include=prompt
