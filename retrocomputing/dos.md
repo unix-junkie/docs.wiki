@@ -131,6 +131,71 @@ This messes up Cyrillic fonts.
 Be sure to back up your `*.fon` files immediately after Windows installation,
 and restore the fonts once you've installed _S3_ video drivers.
 
+### Bochs
+
+[_Bochs_](https://github.com/bochs-emu/Bochs) doesn’t support disk images with **255** heads
+(its limit is **16** heads maximum).
+This means that the largest disk image size _Bochs_ can handle when using CHS
+geometry is **504 MB**.
+
+When started with a larger disk image, it prints:
+
+```console
+00000000000p[SIM   ] >>PANIC<< numerical parameter 'heads' was set to 255, which is out of range 0 to 16
+00000000000e[SIM   ] notify called, but no bxevent_callback function is registered
+00000000000e[SIM   ] notify called, but no bxevent_callback function is registered
+========================================================================
+Bochs is exiting with the following message:
+[SIM   ] numerical parameter 'heads' was set to 255, which is out of range 0 to 16
+```
+
+### QEMU
+
+[_QEMU_](https://www.qemu.org) boots from a raw disk image just fine:
+
+```console
+$ qemu-system-i386 -hda hda.img
+$ qemu-system-i386 -drive if=ide,file=hda.img,index=0,media=disk,format=raw
+```
+
+In both cases, however, _QEMU_ will assume the number of heads to be **16**,
+effectively lowering the CHS-addressable hard drive size limit to **504 MB**,
+similarly to _Bochs_.
+
+It is possible to manually specify the CHS geometry via a separate `-device`
+option, but _QEMU_ exhibits the same head limit of **16**:
+
+```console
+$ qemu-system-i386 \
+> -drive if=none,id=hda,file=hda.img,index=0,media=disk,format=raw \
+> -device ide-hd,drive=hda,cyls=1024,heads=255,secs=63
+qemu-system-i386: -device ide-hd,drive=hda,cyls=1024,heads=255,secs=63: heads must be between 1 and 16
+```
+
+This is because _DOSBox_ and its descendants emulate the BIOS interface,
+which [supports up to **255** heads](https://fd.lod.bz/rbil/interrup/bios/1302.html#642).
+_Bochs_ and _QEMU_ emulate the hardware, specifically an ATA interface,
+and ATA only supports **16** heads.
+
+The discrepancy is supposed to be handled in the BIOS
+(same as on a real system).
+For that to happen, one needs to specify a number of cylinders greater than
+**1024** (**16 320** in our case);
+then the BIOS will increase the number of heads
+to bring the number of cylinders below **1024**
+(as supported by the BIOS interface).
+
+See [this discussion](https://lists.nongnu.org/archive/html/qemu-discuss/2015-04/msg00019.html)
+for reference.
+
+The correct _QEMU_ command line would then be:
+
+```bash
+qemu-system-i386 \
+-drive if=none,id=hda,file=hda.img,index=0,media=disk,format=raw \
+-device ide-hd,drive=hda,cyls=16320,heads=16,secs=63
+```
+
 ### Configuration files
 
 Initially, a reasonable `config.sys` might look like this:
@@ -150,7 +215,7 @@ switches=/F
 devicehigh=c:\dos\setver.exe
 
 country=007,,c:\dos\country.sys
-devicehigh=c:\dos\display.sys CON=(EGA,866,1)
+devicehigh=c:\dos\display.sys con=(EGA,866,1)
 installhigh=c:\dos\nlsfunc.exe c:\dos\country.sys
 
 devicehigh=c:\dos\ramdrive.sys 8192 512 1024 /E
@@ -188,7 +253,7 @@ After `memmaker` is run, it adds `/L` (and, sometimes, `/S`) arguments to
 device=c:\dos\emm386.exe min=0 noems novcpi verbose highscan I=B000-B7FF X=C800-C9FF
 
 devicehigh /L:1,12048 =c:\dos\setver.exe
-devicehigh /L:1,15792 =c:\dos\display.sys CON=(EGA,866,1)
+devicehigh /L:1,15792 =c:\dos\display.sys con=(EGA,866,1)
 
 devicehigh /L:1,5888 =c:\dos\ramdrive.sys 8192 512 1024 /E
 devicehigh /L:1,9072 =c:\dos\ansi.sys
@@ -231,7 +296,7 @@ set path=c:\dos;c:\windows
 shell=c:\dos\command.com /P
 country=007,866,c:\dos\country.sys
 
-devicehigh=c:\dos\display.sys CON=(EGA,866,1)
+devicehigh=c:\dos\display.sys con=(EGA,866,1)
 devicehigh=c:\windows\ifshlp.sys
 
 installhigh=c:\dos\mode.com con codepage prepare=((866) c:\dos\ega.cpi)
