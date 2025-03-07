@@ -78,7 +78,7 @@ include=drivers
 
 [uma]
 include=himem
-device=c:\dos\emm386.exe min=0 noems novcpi verbose highscan I=B000-B7FF X=C800-C9FF
+device=c:\dos\emm386.exe min=0 noems novcpi verbose highscan
 dos=high,umb
 include=codepage
 include=mouse
@@ -89,7 +89,7 @@ include=prompt
 
 [ems]
 include=himem
-device=c:\dos\emm386.exe min=0 ram verbose highscan I=B000-B7FF X=C800-C9FF
+device=c:\dos\emm386.exe min=0 ram verbose highscan
 dos=high,umb
 include=codepage
 include=mouse

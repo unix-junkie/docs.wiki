@@ -246,8 +246,12 @@ loadhigh keyb ru,866,c:\dos\keyboard.sys
 loadhigh c:\dos\doskey /insert
 ```
 
-After `memmaker` is run, it adds `/L` (and, sometimes, `/S`) arguments to
-`devicehigh`, `installhigh`, and `loadhigh` commands. `config.sys`:
+After `memmaker` runs, it adds `/L` (and, sometimes, `/S`) arguments to
+`devicehigh`, `installhigh`, and `loadhigh` commands.
+Note, however, that `I=...` and `X=...` switches of `EMM386` are not portable
+(hardware-dependent).\
+\
+`config.sys`:
 
 ```ini
 device=c:\dos\emm386.exe min=0 noems novcpi verbose highscan I=B000-B7FF X=C800-C9FF
