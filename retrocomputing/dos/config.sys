@@ -41,7 +41,7 @@ installhigh=c:\dos\mode.com con codepage select=866
 
 
 [mouse]
-installhigh=c:\drivers\ctmouse\ctmouse.exe /3 /O
+installhigh=c:\drivers\ctmouse\ctmouse.exe /3
 
 
 [drivers]
