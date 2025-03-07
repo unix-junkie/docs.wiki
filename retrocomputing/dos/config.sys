@@ -38,6 +38,7 @@ device=c:\windows\himem.sys /testmem:off /verbose
 devicehigh=c:\dos\display.sys con=(EGA,866,1)
 installhigh=c:\dos\mode.com con codepage prepare=((866) c:\dos\ega.cpi)
 installhigh=c:\dos\mode.com con codepage select=866
+installhigh=c:\dos\nlsfunc.exe c:\dos\country.sys
 
 
 [mouse]
@@ -54,7 +55,6 @@ devicehigh=c:\dos\setver.exe
 devicehigh=c:\dos\ramdrive.sys 8192 512 1024 /E
 devicehigh=c:\dos\ansi.sys
 
-installhigh=c:\dos\nlsfunc.exe c:\dos\country.sys
 installhigh=c:\dos\keyb.com ru,866,c:\dos\keyboard.sys
 installhigh=c:\dos\doskey.com /insert
 
@@ -64,7 +64,6 @@ set prompt=$e[01;37;45m$p$g$e[0m
 
 
 [noxms]
-include=codepage
 include=mouse
 
 

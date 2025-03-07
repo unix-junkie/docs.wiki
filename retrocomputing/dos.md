@@ -314,14 +314,17 @@ so that non-ASCII characters are displayed correctly, and _Windows_ no longer
 complains about missing code page on start.
 
 Neither `nlsfunc` nor `keyb` are necessary for correct _DOS_ and _Windows_
-operation, so it's better to move them to a separate `config.sys` entry:
+operation, so one may consider moving them to a separate `config.sys` entry:
 
 ```ini
 installhigh=c:\dos\nlsfunc.exe c:\dos\country.sys
 installhigh=c:\dos\keyb.com ru,866,c:\dos\keyboard.sys
 ```
 
-A structured `config.sys` example can be found at [this link](dos/config.sys).  
+Yet, if one wants to be able to switch the active codepage via
+`chcp` (e.g.: `chcp 866`), it is better to have `nlsfunc` loaded.   
+
+A structured `config.sys` example can be found at [this link](dos/config.sys).
 
 ## DOS memory explained
 
