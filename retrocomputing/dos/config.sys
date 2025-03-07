@@ -15,7 +15,7 @@ switches=/F
 set prompt=$p$g
 set temp=c:\tmp
 set comspec=c:\dos\command.com
-set path=c:\dos;c:\windows;c:\nc;c:\vim\vim73;c:\bc45\bin
+set path=c:\dos;c:\windows;c:\nc;c:\vim\vim73;c:\bc4\bin
 set home=c:\users\bass
 
 shell=c:\dos\command.com /P
@@ -35,13 +35,13 @@ device=c:\windows\himem.sys /testmem:off /verbose
 
 
 [codepage]
-devicehigh=c:\dos\display.sys CON=(EGA,866,1)
+devicehigh=c:\dos\display.sys con=(EGA,866,1)
 installhigh=c:\dos\mode.com con codepage prepare=((866) c:\dos\ega.cpi)
 installhigh=c:\dos\mode.com con codepage select=866
 
 
 [mouse]
-installhigh=c:\drivers\ctmouse\ctmouse.exe
+installhigh=c:\drivers\ctmouse\ctmouse.exe /3 /O
 
 
 [drivers]
