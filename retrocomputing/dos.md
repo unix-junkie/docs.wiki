@@ -149,6 +149,13 @@ Bochs is exiting with the following message:
 [SIM   ] numerical parameter 'heads' was set to 255, which is out of range 0 to 16
 ```
 
+If the CHS disk geometry is specified as **16320/16/63**, _Bochs_ indeed
+translates it to **1024/255/63**:
+
+```console
+00000840362i[BIOS  ] ata0-0: PCHS=16320/16/63 translation=lba LCHS=1024/255/63
+```
+
 ### QEMU
 
 [_QEMU_](https://www.qemu.org) boots from a raw disk image just fine:
