@@ -33,7 +33,8 @@
  * Matrox
    * [Matrox Downloads](https://dosdays.co.uk/topics/Manufacturers/matrox_downloads.php)
  * S3
-   * [S3 Downloads](https://www.dosdays.co.uk/topics/Manufacturers/s3_downloads.php) 
+   * [S3 Downloads](https://www.dosdays.co.uk/topics/Manufacturers/s3_downloads.php)
+   * [S3 Vision 864, Trio64, Trio3D, Virge, Savage4 & Savage3D](http://www.win3x.org/win3board/viewtopic.php?t=289)
 
 #### Mouse
 
