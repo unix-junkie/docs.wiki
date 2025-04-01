@@ -131,6 +131,22 @@ This messes up Cyrillic fonts.
 Be sure to back up your `*.fon` files immediately after Windows installation,
 and restore the fonts once you've installed _S3_ video drivers.
 
+### DOSBox Staging
+
+#### Mouse
+
+Version **0.82.0**,
+installed from _Homebrew_ (Linux),
+has problems unlocking the mouse via `Ctrl+F10`.
+This doesn’t depend on the window manager,
+or the driver used (`mouse.sys` vs `ctmouse.exe`),
+or whether the mouse is connected via a COM port, or via PS/2.
+
+Under certain X11 servers (Xvnc, Xnest, [XWin](https://x.cygwin.com),
+[VcXsrv](https://github.com/marchaesen/vcxsrv)), the mouse pointer immediately
+slides to the bottom-right corner of the window, and setting/clearing
+`SDL_MOUSE_RELATIVE` flag has no effect.
+
 ### Bochs
 
 [_Bochs_](https://github.com/bochs-emu/Bochs) doesn’t support disk images with **255** heads
@@ -155,6 +171,10 @@ translates it to **1024/255/63**:
 ```console
 00000840362i[BIOS  ] ata0-0: PCHS=16320/16/63 translation=lba LCHS=1024/255/63
 ```
+
+#### Mouse
+
+Under certain X11 servers (Xvnc, Xnest, XWin, VcXsrv), mouse is unusable.
 
 ### QEMU
 
