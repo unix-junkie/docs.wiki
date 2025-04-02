@@ -261,6 +261,27 @@ qemu-system-i386 \
  * `vbetest.exe` runs.
  * `uvconfig.exe` doesn't detect any supported SuperVGA chip (`univbe.exe` unusable).
 
+QEMU version **7.2+dfsg-7+deb12u3**, included with Debian Linux 12, has issues
+emulating VESA (`vbetest.exe` from _UniVBE_ hangs).
+
+Upgrading to **7.2+dfsg-7+deb12u12** results in `vbetest.exe` finally running,
+but QEMU may now crash with the following messages:
+
+```
+ERROR:../../accel/tcg/tcg-accel-ops.c:81:tcg_handle_interrupt: assertion failed: (qemu_mutex_iothread_locked())
+Bail out! ERROR:../../accel/tcg/tcg-accel-ops.c:81:tcg_handle_interrupt: assertion failed: (qemu_mutex_iothread_locked())
+```
+
+In version **9.2.2** (**9.2.2+ds-1~bpo12+1**), `vbetest.exe` switches to the
+desired VESA mode but eventually hangs.
+
+In all cases, `quake.exe` with any VESA video mode (640x480 and higher) crashes
+with message:
+
+```
+Unable: Unable to load VESA palette
+```
+
 ### Configuration files
 
 Initially, a reasonable `config.sys` might look like this:
