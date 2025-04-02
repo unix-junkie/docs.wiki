@@ -131,6 +131,13 @@ This messes up Cyrillic fonts.
 Be sure to back up your `*.fon` files immediately after Windows installation,
 and restore the fonts once you've installed _S3_ video drivers.
 
+#### VESA
+
+ * VBE **2.0**.
+ * `vbetest.exe` runs.
+ * `uvconfig.exe` lists _S3 Trio64_ family among the supported chipsets, but
+   doesn’t detect it (`univbe.exe` unusable). 
+
 ### DOSBox Staging
 
 #### Mouse
@@ -147,6 +154,13 @@ Under certain X11 servers (Xvnc, Xnest, [XWin](https://x.cygwin.com),
 slides to the bottom-right corner of the window, and setting/clearing
 `SDL_MOUSE_RELATIVE` flag has no effect.
 
+#### VESA
+
+ * VBE **2.0** (upgradeable to **3.0** via _UniVBE_).
+ * `vbetest.exe` runs.
+ * `uvconfig.exe` completes successfully.
+ * `univbe.exe` can be loaded as a TSR.
+ 
 ### Bochs
 
 [_Bochs_](https://github.com/bochs-emu/Bochs) doesn’t support disk images with **255** heads
@@ -175,6 +189,24 @@ translates it to **1024/255/63**:
 #### Mouse
 
 Under certain X11 servers (Xvnc, Xnest, XWin, VcXsrv), mouse is unusable.
+
+#### VESA
+
+##### `vga: extension=vbe`
+
+ * VBE **2.0** (reported).
+ * `vbetest.exe` crashes and hangs the OS (even after `univbe.exe` is loaded).
+ * Other tests of VESA capabilities (`astra.exe`, `hwinfo.exe`) hang. 
+ * `uvconfig.exe` completes successfully when run for the 2nd time
+   (detects WinBond W9970CF PCI with 1 MB, can handle 800x600x16bpp).
+ * `univbe.exe` can be loaded as a TSR.
+
+##### `vga: extension=cirrus`
+
+ * No VBE support.
+ * `vbetest.exe` crashes and hangs the OS.
+ * `uvconfig.exe` successfully detects Cirrus Logic CL-GD5430 with 256 kB, but
+   lists it as an unsupported card (`univbe.exe` unusable).
 
 ### QEMU
 
@@ -222,6 +254,12 @@ qemu-system-i386 \
 -drive if=none,id=hda,file=hda.img,index=0,media=disk,format=raw \
 -device ide-hd,drive=hda,cyls=16320,heads=16,secs=63
 ```
+
+#### VESA
+
+ * VBE **3.0**.
+ * `vbetest.exe` runs.
+ * `uvconfig.exe` doesn't detect any supported SuperVGA chip (`univbe.exe` unusable).
 
 ### Configuration files
 
