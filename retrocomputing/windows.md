@@ -168,3 +168,7 @@ _wxPython_ provides binary builds that target Python 2.5:
    ![Update Windows 2000, XP and Vista the Easy Way: Using a WSUS Server!](https://img.youtube.com/vi/vdIVMwV9MCk/0.jpg)](https://www.youtube.com/watch?v=vdIVMwV9MCk)
  * [Windows Update Restored](https://windowsupdaterestored.com)\
    [![Getting Windows Update To Work on Windows 9x!](https://img.youtube.com/vi/xbeqLmSVqvs/0.jpg)](https://www.youtube.com/watch?v=xbeqLmSVqvs)
+
+## Defender
+
+ * [Windows Defender is enough, if you harden it](https://0ut3r.space/2022/03/06/windows-defender/)
