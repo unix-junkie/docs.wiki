@@ -257,9 +257,26 @@ qemu-system-i386 \
 
 #### VESA
 
+QEMU, among other video cards, can emulate the following:
+
+ - Standard VGA with Bochs VBE extensions (`-vga std`, the default)
+ - Cirrus Logic CL-GD5446 (`-vga cirrus`)
+ - VMWare SVGA-II (`-vga vmware`)
+
+In all the above cases,
+VESA support is provided by [SeaBIOS](https://www.seabios.org/SeaBIOS):
+
  * VBE **3.0**.
  * `vbetest.exe` runs.
  * `uvconfig.exe` doesn't detect any supported SuperVGA chip (`univbe.exe` unusable).
+
+Additionally, in case CL-GD5446 is used,
+VESA implementation can be replaced with that of _UniVBE_.
+
+| SeaBIOS                            | UniVBE                             |
+|------------------------------------|------------------------------------|
+| ![](images/qemu-cirrus-hwinfo.png) | ![](images/qemu-univbe-hwinfo.png) |
+| ![](images/qemu-cirrus-nssi.png)   | ![](images/qemu-univbe-nssi.png)   |
 
 QEMU version **7.2+dfsg-7+deb12u3**, included with Debian Linux 12, has issues
 emulating VESA (`vbetest.exe` from _UniVBE_ hangs).
