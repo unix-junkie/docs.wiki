@@ -194,6 +194,8 @@ Under certain X11 servers (Xvnc, Xnest, XWin, VcXsrv), mouse is unusable.
 
 ##### `vga: extension=vbe`
 
+The default VGA ROM image (`vgaromimage: file=/usr/share/vgabios/vgabios-stdvga.bin`):
+
  * VBE **2.0** (reported).
  * `vbetest.exe` crashes and hangs the OS (even after `univbe.exe` is loaded).
  * Other tests of VESA capabilities (`astra.exe`, `hwinfo.exe`) hang. 
@@ -201,12 +203,33 @@ Under certain X11 servers (Xvnc, Xnest, XWin, VcXsrv), mouse is unusable.
    (detects WinBond W9970CF PCI with 1 MB, can handle 800x600x16bpp).
  * `univbe.exe` can be loaded as a TSR.
 
+The alternative VGA ROM image from _SeaBIOS_
+(`vgaromimage: file=/usr/share/vgabios/vgabios-stdvga.bin`):
+
+ * VBE **3.0**.
+ * `vbetest.exe` crashes and hangs the OS.
+ * `uvconfig.exe` terminates with an "out of memory" message. 
+ * Both `hwinfo.exe` and `nssi.exe` report a 256 kB VGA card with a VESA 3.0
+   implementation by _SeaBIOS_.
+
+Since the amount of video memory is ridiculously small,
+it is better to proceed with the _Cirrus_ option. 
+
 ##### `vga: extension=cirrus`
 
- * No VBE support.
- * `vbetest.exe` crashes and hangs the OS.
- * `uvconfig.exe` successfully detects Cirrus Logic CL-GD5430 with 256 kB, but
-   lists it as an unsupported card (`univbe.exe` unusable).
+ * Cirrus Logic CL-GD5430 with 2 MB of video RAM.
+ * VBE **2.0**.
+ * Windows 3.x successfully runs with a VESA driver (unless `univbe.exe` is loaded).
+ * `uvconfig.exe` successfully detects Cirrus Logic CL-GD5430 with 2 MB
+   (when run for the 2nd time).
+ * `univbe.exe` can be loaded as a TSR.
+ * `vbetest.exe` crashes and hangs the OS (regardless of whether `univbe.exe`
+   is loaded or not).
+
+| VGABIOS                             |
+|-------------------------------------|
+| ![](images/bochs-cirrus-hwinfo.png) |
+| ![](images/bochs-cirrus-nssi.png)   |
 
 ### QEMU
 
