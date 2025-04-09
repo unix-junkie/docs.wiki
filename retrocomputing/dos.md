@@ -204,7 +204,7 @@ The default VGA ROM image (`vgaromimage: file=/usr/share/vgabios/vgabios-stdvga.
  * `univbe.exe` can be loaded as a TSR.
 
 The alternative VGA ROM image from _SeaBIOS_
-(`vgaromimage: file=/usr/share/vgabios/vgabios-stdvga.bin`):
+(`vgaromimage: file=/usr/share/seabios/vgabios-stdvga.bin`):
 
  * VBE **3.0**.
  * `vbetest.exe` crashes and hangs the OS.
